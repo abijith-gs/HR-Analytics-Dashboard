@@ -8,7 +8,7 @@ This project uses Excel, SQL, Power BI, and Tableau to transform HR data into me
 
 ## Dashboard
 
-![HR Analytics Dashboard](Images/HR_Analytics_Dashboard.png)
+![HR Analytics Dashboard](HR_Analytics_Dashboard.png)
 
 ## Objectives
 
